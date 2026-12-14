@@ -374,8 +374,8 @@ function RSLeadSubmit(form, event) {
       utm_term: payloadData.utm_term || '',
       utm_content: payloadData.utm_content || '',
       gclid: payloadData.gclid || '',
-      gbraid: payloadData.gbraid || '',
-      wbraid: payloadData.wbraid || '',
+    //   gbraid: payloadData.gbraid || '',
+    //   wbraid: payloadData.wbraid || '',
       campaign_name: payloadData.campaign_name || '',
       sub_source: payloadData.sub_source || '',
       landing_page: cleanLandingPage,
@@ -428,8 +428,8 @@ function RSLeadSubmit(form, event) {
       utm_term: payloadData.utm_term || '',
       utm_content: payloadData.utm_content || '',
       gclid: payloadData.gclid || '',
-      gbraid: payloadData.gbraid || '',
-      wbraid: payloadData.wbraid || '',
+    //   gbraid: payloadData.gbraid || '',
+    //   wbraid: payloadData.wbraid || '',
       query: payloadData.comments || 'Please arrange a callback',
       device: payloadData.device || (window.innerWidth < 768 ? 'mobile' : 'desktop'),
       userIP: finalIp,
@@ -484,8 +484,8 @@ function RSLeadSubmit(form, event) {
         sheetData.append('ad_group_name', payloadData.ad_group_name || '');
         sheetData.append('ad_group_id', payloadData.ad_group_id || '');
         sheetData.append('gclid', payloadData.gclid || '');
-        sheetData.append('gbraid', payloadData.gbraid || '');
-        sheetData.append('wbraid', payloadData.wbraid || '');
+        // sheetData.append('gbraid', payloadData.gbraid || '');
+        // sheetData.append('wbraid', payloadData.wbraid || '');
         sheetData.append('fbclid', payloadData.fbclid || '');
         sheetData.append('sourceurl', payloadData.landing_page || payloadData.SourceURL || window.location.href);
         sheetData.append('landing_page', payloadData.landing_page || payloadData.SourceURL || window.location.href);

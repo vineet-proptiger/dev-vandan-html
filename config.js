@@ -3,7 +3,7 @@
 =============================================================== */
 
 window.PROJECT_ID = "3528510";
-window.PROJECT_NAME = "Dev Vandan";
+window.PROJECT_NAME = "Dev Vandan New Launch";
 window.DEVELOPER_NAME = "Devansh Group";
 window.RERA_NO = "Coming Soon";
 window.WHATSAPP_NO = "919560582493";
